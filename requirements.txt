@@ -1,0 +1,19 @@
+# Web Framework
+fastapi
+uvicorn[standard]
+
+# Validación de Datos (Fundamental)
+pydantic[email]
+
+# Base de Datos y ORM (Paso 4 y 5 del esquema)
+sqlalchemy
+psycopg2-binary
+
+# Procesamiento de archivos (Para leer los PDFs de los CVs)
+pymupdf
+
+# Variables de entorno (Para seguridad)
+python-dotenv
+
+# IA (Para el feedback)
+openai

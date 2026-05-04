@@ -1,0 +1,21 @@
+# Entorno virtual (Nunca se sube, cada uno crea el suyo)
+venv/
+env/
+.venv/
+
+# Archivos de configuración con contraseñas (¡Seguridad!)
+.env
+
+# Cache de Python (Archivos temporales basura)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Carpetas de editores (VS Code, PyCharm)
+.vscode/
+.idea/
+
+# Base de datos local (Si usaras SQLite o logs)
+*.db
+*.log
